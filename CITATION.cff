@@ -1,0 +1,26 @@
+# DRAFT — replace all author placeholders before committing or public release.
+# Match the confirmed contributor names and order. Add or remove entries as needed.
+# Include the supervisor only if authorship/contribution is agreed.
+# Add a repository version, release date or paper DOI only when confirmed.
+cff-version: 1.2.0
+message: "If you use this research repository, please cite it using the metadata below."
+title: "AI-Powered Community-Based Road Safety and Route Intelligence System"
+authors:
+  - given-names: "Author 1 Given Names"
+    family-names: "Author 1 Family Name"
+  - given-names: "Author 2 Given Names"
+    family-names: "Author 2 Family Name"
+  - given-names: "Author 3 Given Names"
+    family-names: "Author 3 Family Name"
+  - given-names: "Author 4 Given Names"
+    family-names: "Author 4 Family Name"
+repository-code: "https://github.com/Sohug6223/AI-Powered-Road-Safety-Research"
+abstract: "Research documentation and reproducibility records for an integrated framework connecting task-specific visual road hazard observations, community-based evidence assessment, dynamic incident assessment and uncertainty-aware route recommendation. The framework was examined through eleven experiments, including controlled computational integration and validation. Real-world safety improvement has not been established."
+keywords:
+  - "Road safety"
+  - "Artificial intelligence"
+  - "Computer vision"
+  - "Community-based incident verification"
+  - "Dynamic hazard assessment"
+  - "Risk-aware routing"
+  - "Bangladesh"
