@@ -1,7 +1,8 @@
 cff-version: 1.2.0
-message: "If you use this research repository, please cite it using the metadata below."
+message: "If you use this research repository, please cite the associated published article."
 title: "AI-Powered Community-Based Road Safety and Route Intelligence System"
 type: software
+
 authors:
   - given-names: "Md. Sohug"
     family-names: "Mia"
@@ -14,7 +15,9 @@ authors:
     family-names: "Shil"
   - given-names: "Kazi Rubaiyat Shahriar"
     family-names: "Rahman"
+
 repository-code: "https://github.com/Sohug6223/AI-Powered-Road-Safety-Research"
+
 keywords:
   - "Road safety"
   - "Artificial intelligence"
@@ -23,3 +26,28 @@ keywords:
   - "Dynamic hazard assessment"
   - "Risk-aware routing"
   - "Bangladesh"
+
+preferred-citation:
+  type: article
+  title: "AI-Powered Community-Based Road Safety and Route Intelligence System"
+  authors:
+    - given-names: "Md. Sohug"
+      family-names: "Mia"
+      orcid: "https://orcid.org/0009-0004-4972-084X"
+    - given-names: "Afridy"
+      family-names: "Zaman"
+    - given-names: "Fahim Imtiaz"
+      family-names: "Bhuiyan"
+    - given-names: "Kishor Kumar"
+      family-names: "Shil"
+    - given-names: "Kazi Rubaiyat Shahriar"
+      family-names: "Rahman"
+  journal: "International Journal of Advanced Research in Science, Communication and Technology"
+  year: 2026
+  month: 12
+  volume: 6
+  issue: 8
+  start: 862
+  end: 883
+  doi: "10.48175/IJARSCT-42188"
+  url: "https://www.ijarsct.co.in/Paper42188.html"
