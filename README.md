@@ -4,7 +4,7 @@ Research repository for an integrated road hazard observation, community verific
 
 **Research scope:** Controlled computational evaluation.  
 **Research experiments:** EXP01–EXP11 (12 exported Kaggle notebooks, including both parts of EXP08).  
-**Repository status:** Research documentation and notebook exports are available in this private repository.  
+**Repository status:** Research documentation and notebook exports are publicly available in this repository.  
 **Publication status:** Accepted for publication in the International Journal of Advanced Research in Science, Communication and Technology (IJARSCT) on 31 December 2026. Publication and DOI assignment are pending.
 
 ## Research overview
@@ -142,11 +142,11 @@ The original EXP08 Kaggle notebooks remain private drafts because committing the
 | [Citation metadata](CITATION.cff) | Updated author list and ORCID; publication DOI pending |
 | Original evidence archives, datasets and trained checkpoints | Maintained separately; not included as a complete artifact release |
 
-The repository is currently private. The notebook exports and documentation are available to authorized repository users. A final audit of notebook content, exact versions, external dependencies, sensitive information and redistribution permissions is required before any public release.
+The repository provides public access to the exported notebooks and research documentation. Original datasets, trained checkpoints and complete experimental evidence archives are maintained separately and remain subject to applicable access and redistribution conditions.
 
 ## Data and code availability
 
-The exported computational notebooks for EXP01–EXP11 and consolidated research documentation are available in this private repository. The original Kaggle notebooks, prepared datasets, model checkpoints and supporting experimental archives are maintained separately. Access to these additional materials is subject to the applicable permissions and availability.
+The exported computational notebooks for EXP01–EXP11 and consolidated research documentation are available in this public repository. The original Kaggle notebooks, prepared datasets, model checkpoints and supporting experimental archives are maintained separately. Access to these additional materials is subject to the applicable permissions and availability.
 
 Dataset source information, recorded experimental splits and unresolved licensing conditions are documented in [DATASET_PROVENANCE.md](DATASET_PROVENANCE.md). Public access and exact saved notebook versions, notebook export contents, dataset dependencies and artifact permissions must be verified before claiming full public reproducibility. Dataset repository licenses do not necessarily establish redistribution rights for every constituent image. Only materials with appropriate permission will be released.
 
